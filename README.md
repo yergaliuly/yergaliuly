@@ -5,7 +5,6 @@ Java Backend Developer.
 I'm a student at Astana IT University, building Java backend services
 with [KDvibers](https://github.com/KDvibers).
 
-[LinkedIn](https://www.linkedin.com/in/daniyar-yergalyuly-8b6363447/)
 
 ## 🛠 Projects
 
