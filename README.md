@@ -1,61 +1,74 @@
 # Daniyar Yergalyuly
 
-Java Backend Developer.
+**Java Backend Developer**
 
 I'm a student at Astana IT University, building Java backend services
-with [KDvibers](https://github.com/KDvibers).
+with [KDvibers](https://github.com/KDvibers), a team of two.
 
+## Stack
 
-## 🛠 Projects
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/java-dark.svg"><img src="assets/stack/java-light.svg" alt="Java 21" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/spring-boot-dark.svg"><img src="assets/stack/spring-boot-light.svg" alt="Spring Boot" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql-dark.svg"><img src="assets/stack/postgresql-light.svg" alt="PostgreSQL" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/docker-dark.svg"><img src="assets/stack/docker-light.svg" alt="Docker" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/maven-dark.svg"><img src="assets/stack/maven-light.svg" alt="Maven" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/github-actions-dark.svg"><img src="assets/stack/github-actions-light.svg" alt="GitHub Actions" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/git-dark.svg"><img src="assets/stack/git-light.svg" alt="Git" height="30"></picture>
 
-A few things I've been building with the team:
+Also Spring Security, Spring Data JPA, Flyway, WebSocket, OpenAPI, JUnit, Testcontainers,
+gRPC, Python and TypeScript. [See the stack by project](docs/STACK.md).
 
-- **[HackAtlas](https://github.com/KDvibers/HackAtlas)** — A hackathon discovery app.
-  I work on the Java backend, infrastructure and CI.<br>
-  `Java` `Spring Boot` `PostgreSQL` `Docker`
-- **[FocusDuo](https://github.com/KDvibers/FocusDuo)** — A desktop app for shared
-  focus sessions and session history.
-  [Windows release](https://github.com/KDvibers/FocusDuo/releases/tag/v0.1.0).<br>
-  `Java` `Spring Boot` `WebSocket` `Compose Desktop`
-- **[StudyMate](https://github.com/yergaliuly/StudyMate)** — A PDF-based study app
-  with notes, quizzes and learning history.<br>
-  `Java` `Spring Boot` `PostgreSQL` `React`
-- **[Forte Cash Audit](https://github.com/KDvibers/forte-cash-audit)** — Local video
-  analysis with timestamped evidence. I develop the analyzer and local model pipeline.<br>
-  `Python` `Local models` `Video analysis`
+## Projects
 
-## 💻 Tech Stack
+### [HackAtlas](https://github.com/KDvibers/HackAtlas)
 
-**Backend & data**
+Hackathon catalog for Android and iOS. I own the
+[backend](https://github.com/KDvibers/HackAtlas/tree/main/backend): search, accounts,
+moderation, the PostgreSQL schema and CI. My teammate builds the mobile app, and CI checks
+API responses against our shared
+[OpenAPI contract](https://github.com/KDvibers/HackAtlas/blob/main/api/openapi.yaml).
 
-![Java](assets/badges/color/java.svg)
-![Spring Boot](assets/badges/color/spring-boot.svg)
-![Spring Security](assets/badges/color/spring-security.svg)
-![Spring Data JPA](assets/badges/color/spring-data-jpa.svg)
-![PostgreSQL](assets/badges/color/postgresql.svg)
-![SQL](assets/badges/color/sql.svg)
-![Flyway](assets/badges/color/flyway.svg)
-![REST](assets/badges/color/rest.svg)
-![WebSocket](assets/badges/color/websocket.svg)
-![OpenAPI](assets/badges/color/openapi.svg)
+`Java 21` `Spring Boot` `PostgreSQL` `Flyway` `Docker`
 
-**Tools & delivery**
+### [FocusDuo](https://github.com/KDvibers/FocusDuo)
 
-![Docker](assets/badges/color/docker.svg)
-![Git](assets/badges/color/git.svg)
-![Maven](assets/badges/color/maven.svg)
-![GitHub Actions](assets/badges/color/github-actions.svg)
-![JUnit](assets/badges/color/junit.svg)
-![Testcontainers](assets/badges/color/testcontainers.svg)
+Shared focus timer for two people, [released for Windows](https://github.com/KDvibers/FocusDuo/releases/tag/v0.1.0).
+I built the [server](https://github.com/KDvibers/FocusDuo/tree/main/backend) that keeps both
+desktop apps in sync. A running timer survives a server restart.
 
-[Full stack and project context](docs/STACK.md)
+`Java 21` `Spring Boot` `WebSocket` `PostgreSQL`
 
-## 🌐 Socials
+### [QuorumLab](https://github.com/yergaliuly/QuorumLab)
 
-[![LinkedIn](assets/badges/color/linkedin.svg)](https://www.linkedin.com/in/daniyar-yergalyuly-8b6363447/)
-[![KDvibers on GitHub](assets/badges/color/kdvibers.svg)](https://github.com/KDvibers)
+Key-value store on three servers that keeps working when one of them fails. It is my own
+project for learning distributed systems, built with an AI coding agent. CI runs 10,000
+failure simulations every night.
 
-## 🎓 Learning
+`Java 21` `gRPC` `Raft` `Docker`
 
-[Selected Coursera certificates](docs/CERTIFICATIONS.md) ·
-[HackAlem AI participation](assets/certificates/hackalem-ai-participation-2026.pdf)
+## Hackathons and side projects
+
+- **[Zcroll](https://github.com/KDvibers/Zcroll)** is a Telegram feed of mini-games, made for
+  Zcash Build Weekend. I built the game engine, the server and the Zcash testnet integration.
+  [Play Zcroll](https://zcroll.onrender.com) (the first start can take a minute).
+- **[Forte Cash Audit](https://github.com/KDvibers/forte-cash-audit)** finds cash left unattended
+  in video from a bank cash desk. I built the
+  [analyzer](https://github.com/KDvibers/forte-cash-audit/tree/main/analyzer) on local vision models.
+- **[StudyMate](https://github.com/yergaliuly/StudyMate)** turns a PDF into notes and quizzes.
+  I built the [React frontend](https://github.com/yergaliuly/StudyMate/tree/main/frontend).
+
+## Education
+
+Software Engineering, third year. My diploma project is
+[HackTeam](https://github.com/HackTeam-AITU/hackteam-diploma), a hackathon and team formation
+platform, where I'm responsible for the backend and security.
+
+Coursera specializations:
+[Software Design and Architecture](https://www.coursera.org/account/accomplishments/specialization/S0XS0JPD2RP0),
+[Software Testing and Automation](https://www.coursera.org/account/accomplishments/specialization/KFJCDHOAMANT),
+[Cloud Computing](https://www.coursera.org/account/accomplishments/specialization/9ZR7Z0DDU9LS)
+([issuers and dates](docs/CERTIFICATIONS.md)).
+
+## Contact
+
+Find me on [LinkedIn](https://www.linkedin.com/in/daniyar-yergalyuly-8b6363447/).

@@ -1,38 +1,27 @@
-# Stack
+# Stack by project
 
-Technologies from my projects and completed coursework, grouped by context.
-This is a record of what I use or have worked with, rather than a proficiency ranking.
+What I used in each project and which part of it is mine.
 
-## Backend and data
+[Back to my profile](../README.md)
 
-Java, Spring Boot, Spring Security, Spring Data JPA, PostgreSQL, SQL,
-Flyway, REST APIs and WebSocket.
+## Java backend
 
-I work on the backend, infrastructure and server CI in
-[HackAtlas](https://github.com/KDvibers/HackAtlas).
-Java and PostgreSQL are also part of our
-[FocusDuo](https://github.com/KDvibers/FocusDuo) and
-[StudyMate](https://github.com/yergaliuly/StudyMate) projects.
+| Project | My part | Stack |
+| --- | --- | --- |
+| [HackAtlas](https://github.com/KDvibers/HackAtlas) | Backend, PostgreSQL schema, infrastructure and server CI | Java 21, Spring Boot, Spring Security, Spring Data JPA, Flyway, PostgreSQL, OpenAPI, Testcontainers, Maven, Docker, GitHub Actions |
+| [FocusDuo](https://github.com/KDvibers/FocusDuo) | Server | Java 21, Spring Boot, Spring Security, Spring Data JPA, WebSocket, Flyway, PostgreSQL, JUnit, Maven, Docker |
+| [HackTeam](https://github.com/HackTeam-AITU/hackteam-diploma), diploma project | Backend and security | Java 21, Spring Boot, Spring Security, Spring Data JPA, Flyway, PostgreSQL, OpenAPI, Maven |
+| [QuorumLab](https://github.com/yergaliuly/QuorumLab) | Whole project, built with an AI coding agent | Java 21, gRPC, Raft, JUnit, Gradle, Docker, GitHub Actions |
 
-## Additional project tooling
+## Other projects
 
-Python, local vision-language models, Qwen3-VL, llama.cpp, PyAV and Pillow.
+| Project | My part | Stack |
+| --- | --- | --- |
+| [Zcroll](https://github.com/KDvibers/Zcroll) | Game engine, server and Zcash testnet integration | TypeScript, Node.js, zcash.js |
+| [Forte Cash Audit](https://github.com/KDvibers/forte-cash-audit) | Video analyzer: local model inference, time-based rules and evidence frames | Python, Qwen3-VL, llama.cpp, PyAV, Pillow |
+| [StudyMate](https://github.com/yergaliuly/StudyMate) | Frontend | JavaScript, React, Vite, Playwright |
 
-My work on [Forte Cash Audit](https://github.com/KDvibers/forte-cash-audit)
-centres on the analyzer: local model inference, frames and timestamps,
-temporal rules, evidence and evaluation. My teammate develops the application
-backend and web interface.
+My teammate builds the mobile app in HackAtlas, the desktop app in FocusDuo, the web app
+and its backend in Forte Cash Audit, and the Java backend in StudyMate.
 
-## Testing and delivery
-
-Git, Maven, Docker, GitHub Actions, JUnit, Testcontainers and OpenAPI.
-My completed coursework also covers Selenium and Postman;
-see my [selected Coursera certificates](CERTIFICATIONS.md).
-
-## Across our team projects
-
-JavaScript, React, Vite, Node.js, Express, Prisma, Kotlin and Compose.
-
-These appear across StudyMate, [Habit-Tracker](https://github.com/yergaliuly/Habit-Tracker),
-FocusDuo and HackAtlas. This describes the team's stack; it does not assign
-all frontend, desktop or mobile development to me.
+My coursework also covers Selenium and Postman, see [my certificates](CERTIFICATIONS.md).

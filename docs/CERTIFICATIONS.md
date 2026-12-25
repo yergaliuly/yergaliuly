@@ -1,6 +1,6 @@
-# Selected Coursera certificates
+# Certificates
 
-Three completed specializations selected for my Java backend development focus.
+Three completed Coursera specializations and one hackathon.
 
 [Back to my profile](../README.md)
 
@@ -21,3 +21,9 @@ Three completed specializations selected for my Java backend development focus.
 **University of Illinois Urbana-Champaign** · Specialization · Completed August 26, 2026
 
 [Verify on Coursera](https://www.coursera.org/account/accomplishments/specialization/9ZR7Z0DDU9LS)
+
+## HackAlem AI
+
+**Hackathon in Astana** · Participation · November 1, 2026
+
+[Open the certificate (PDF)](../assets/certificates/hackalem-ai-participation-2026.pdf)

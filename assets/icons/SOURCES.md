@@ -40,6 +40,10 @@ The standalone cards in `../tech/` embed the corresponding original Devicon SVG 
 
 The cards are self-contained vector files with no external images, scripts, or font downloads. The included [MIT license](LICENSE) also accompanies these derived copies.
 
+## Stack chips
+
+The chips in `../stack/` embed the original `java.svg`, `spring.svg`, `postgresql.svg`, `docker.svg`, `maven.svg`, `githubactions.svg` and `git.svg` artwork with unchanged paths and colors, scaled to 18 px. The background, border and label are local additions. The same [MIT license](LICENSE) applies to the embedded artwork.
+
 ## Future Lab toolkit panels
 
 The four panels in `../lab/future/toolkit.svg`, `toolkit-mobile.svg`, `team-toolkit.svg` and `team-toolkit-mobile.svg` embed the eight core and four team-project icons listed above. The original inner SVG artwork, colors and gradients are retained; the nested viewport positions and scales each icon. Internal IDs and their references receive a per-icon prefix to prevent gradient and clip-path collisions between logos. Glass platforms, backgrounds and readable labels are original local presentation additions. Desktop panels use four columns and mobile panels use two. The same MIT license applies to the embedded Devicon artwork.
